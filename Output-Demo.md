@@ -6,4 +6,4 @@
 ![](https://github.com/Shrestha-Bhandari/Socio-economic-analysis-of-Public-Health-Policies/blob/main/Main%20Files/Demo/Sociolens-2.png)
 
 ## Output Demo 3
-[Link](https://github.com/Shrestha-Bhandari/Socio-economic-analysis-of-Public-Health-Policies/blob/main/Main%20Files/Demo/Sociolens-3.png)
+![](https://github.com/Shrestha-Bhandari/Socio-economic-analysis-of-Public-Health-Policies/blob/main/Main%20Files/Demo/Sociolens-3.png)
